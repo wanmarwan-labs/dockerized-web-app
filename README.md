@@ -20,3 +20,9 @@ This project is part of my DevOps learning journey at Wan Marwan Labs.
 - Build Dockerized applications.
 - Implement CI/CD using GitHub Actions.
 - Practice deployment automation.
+
+## Features
+
+- Dockerized web application.
+- Automated deployment.
+- CI/CD integration.
